@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-red: #C0392B;
+  --color-brand-black: #1C1C1C;
+  --color-brand-dark: #2D3142;
+  --color-brand-gray: #6B6B6B;
+  --color-brand-offwhite: #F7F7F7;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Global design adjustments to make text and typography show bolder and highly readable */
+p, span, li, button, input, select, textarea {
+  font-weight: 500 !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+}
+
+/* Position Tawk.to customer support widget based on active view to avoid overlapping critical elements */
+body:not(.portal-active) .tawk-min-container,
+body:not(.portal-active) #tawkchat-iframe-container,
+body:not(.portal-active) iframe[src*="tawk.to"],
+body:not(.portal-active) iframe[title="chat widget"] {
+  bottom: 30px !important;
+  right: 30px !important;
+  top: auto !important;
+  left: auto !important;
+}
+
+@media (max-width: 767px) {
+  body:not(.portal-active) .tawk-min-container,
+  body:not(.portal-active) #tawkchat-iframe-container,
+  body:not(.portal-active) iframe[src*="tawk.to"],
+  body:not(.portal-active) iframe[title="chat widget"] {
+    bottom: 20px !important;
+    right: 20px !important;
+    top: auto !important;
+    left: auto !important;
+  }
+}
+
+body.portal-active .tawk-min-container,
+body.portal-active #tawkchat-iframe-container,
+body.portal-active iframe[src*="tawk.to"],
+body.portal-active iframe[title="chat widget"] {
+  bottom: 30px !important;
+  right: 30px !important;
+  top: auto !important;
+  left: auto !important;
+}
+
+@media (max-width: 767px) {
+  body.portal-active .tawk-min-container,
+  body.portal-active #tawkchat-iframe-container,
+  body.portal-active iframe[src*="tawk.to"],
+  body.portal-active iframe[title="chat widget"] {
+    bottom: 95px !important; /* Spacers: 72px bottom-menu + 23px spacing = 95px */
+    right: 20px !important;  /* 20px right margin spacing */
+    top: auto !important;
+    left: auto !important;
+  }
+}

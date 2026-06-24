@@ -1,0 +1,16 @@
+# GEMINI_API_KEY: Required for Gemini AI API calls.
+# AI Studio automatically injects this at runtime from user secrets.
+# Fill this in with your Google Gemini API Key from Google AI Studio.
+GEMINI_API_KEY="YOUR_GEMINI_API_KEY_HERE"
+
+# APP_URL: The URL where this applet is hosted.
+# Automatically configured by the AI Studio environment, or set manually for custom deployment.
+APP_URL="https://valoradigitalbank.com"
+
+# Secure SMTP Server configuration for real-time OTP email delivery
+SMTP_HOST="smtp.mailtrap.io"
+SMTP_PORT="2525"
+SMTP_SECURE="false" # set to "true" for port 465, or "false" for 587/25
+SMTP_USER="your_smtp_username"
+SMTP_PASS="your_smtp_password"
+SMTP_FROM='"Valora Trust Security" <security@valora-trust.ch>'
